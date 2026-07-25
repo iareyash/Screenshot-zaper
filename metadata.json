@@ -1,0 +1,6 @@
+{
+  "name": "On-Screen Vision Assistant",
+  "description": "Floating screen capture and vision AI widget with region cropping, instant AI screen analysis, and browser automation simulator.",
+  "requestFramePermissions": ["display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
